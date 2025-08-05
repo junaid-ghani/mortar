@@ -65,7 +65,7 @@ const Home4TeamSection = () => {
                             <div className="row g-4 justify-content-between align-items-end">
                                 <div className="col-xl-5 col-md-6 wow animate fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
                                     <div className="section-title2">
-                                        <h2><strong>We’ve Most</strong> Talented Team.</h2>
+                                        <h2><strong>Our </strong> Team</h2>
                                         <p>To provide most expensive work for our clients in the world-wide.</p>
                                     </div>
                                 </div>
@@ -109,8 +109,8 @@ const Home4TeamSection = () => {
                                                 </div>
                                             </div>
                                             <div className="team-content">
-                                                <h5><Link href="/team/details">Mr. Jorche Milton</Link></h5>
-                                                <span>(CTO, Co-founder)</span>
+                                                <h5><Link href="/team/details">Liam Owen</Link></h5>
+                                                <span>(Managing Director)</span>
                                                 <svg className="divider" height={6} viewBox="0 0 312 6" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                     <path d="M5 2.5L0 0.113249V5.88675L5 3.5V2.5ZM307 3.5L312 5.88675V0.113249L307 2.5V3.5ZM4.5 3.5H307.5V2.5H4.5V3.5Z" />
                                                 </svg>
@@ -139,8 +139,8 @@ const Home4TeamSection = () => {
                                                 </div>
                                             </div>
                                             <div className="team-content">
-                                                <h5><Link href="/team/details">Robert Jhonson</Link></h5>
-                                                <span>(Marketing Head)</span>
+                                                <h5><Link href="/team/details">Daniyel Karlos</Link></h5>
+                                                <span>(Digital Marketing)</span>
                                                 <svg className="divider" height={6} viewBox="0 0 312 6" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                     <path d="M5 2.5L0 0.113249V5.88675L5 3.5V2.5ZM307 3.5L312 5.88675V0.113249L307 2.5V3.5ZM4.5 3.5H307.5V2.5H4.5V3.5Z" />
                                                 </svg>
@@ -169,8 +169,8 @@ const Home4TeamSection = () => {
                                                 </div>
                                             </div>
                                             <div className="team-content">
-                                                <h5><Link href="/team/details">Daniel Ryan</Link></h5>
-                                                <span>(Sr. Marketing Manager)</span>
+                                                <h5><Link href="/team/details">William Levi</Link></h5>
+                                                <span>(UI/UX Designer)</span>
                                                 <svg className="divider" height={6} viewBox="0 0 312 6" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                     <path d="M5 2.5L0 0.113249V5.88675L5 3.5V2.5ZM307 3.5L312 5.88675V0.113249L307 2.5V3.5ZM4.5 3.5H307.5V2.5H4.5V3.5Z" />
                                                 </svg>
@@ -189,7 +189,7 @@ const Home4TeamSection = () => {
                                             </div>
                                         </div>
                                     </SwiperSlide>
-                                    <SwiperSlide className="swiper-slide">
+                                   <SwiperSlide className="swiper-slide">
                                         <div className="team-card">
                                             <div className="team-img">
                                                 <Link href="/team/details"><img src="/assets/img/home4/team-img4.png" alt="" /></Link>
@@ -199,8 +199,8 @@ const Home4TeamSection = () => {
                                                 </div>
                                             </div>
                                             <div className="team-content">
-                                                <h5><Link href="/team/details">Mrs. Emily Sophia</Link></h5>
-                                                <span>(Jr. Marketing Manager)</span>
+                                                <h5><Link href="/team/details">Daniel Jack</Link></h5>
+                                                <span>(Web Developer)</span>
                                                 <svg className="divider" height={6} viewBox="0 0 312 6" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                     <path d="M5 2.5L0 0.113249V5.88675L5 3.5V2.5ZM307 3.5L312 5.88675V0.113249L307 2.5V3.5ZM4.5 3.5H307.5V2.5H4.5V3.5Z" />
                                                 </svg>
@@ -219,7 +219,7 @@ const Home4TeamSection = () => {
                                             </div>
                                         </div>
                                     </SwiperSlide>
-                                    <SwiperSlide className="swiper-slide">
+                                     {/* <SwiperSlide className="swiper-slide">
                                         <div className="team-card">
                                             <div className="team-img">
                                                 <Link href="/team/details"><img src="/assets/img/home4/team-img5.png" alt="" /></Link>
@@ -278,7 +278,7 @@ const Home4TeamSection = () => {
                                                 </ul>
                                             </div>
                                         </div>
-                                    </SwiperSlide>
+                                    </SwiperSlide> */}
                                 </div>
                             </Swiper>
                         </div>

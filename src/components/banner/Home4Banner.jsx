@@ -63,14 +63,18 @@ const Home4Banner = () => {
           <div className="col-lg-6">
             <div className="banner-content-wrap">
               <div className="subtitle">
-                <span>#1 Rated Marketing Agency</span>
+                <span>2.5m We consultant customer word-wide</span>
                 <i className="corner tl" />
                 <i className="corner tr" />
                 <i className="corner br" />
                 <i className="corner bl" />
               </div>
-              <h1><span>Let’s Grow</span> Your Business.</h1>
-              <p>We provides services related to online <span>Marketing, Development, Design,</span> and other digital solutions for clients.</p>
+              {/* <h1><span>Let’s Grow</span> Your Business.</h1> */}
+              {/* <p>We provides services related to online <span>Marketing, Development, Design,</span> and other digital solutions for clients.</p> */}
+                              
+              <h1><span>Build,</span> Grow & Succeed with Digitizal</h1>
+              
+              <p>Join thousands of businesses that trust <span>Digitizal to bring their ideas to life. </span>Let’s shape the future of digital excellence together!</p>
               <div className="btn-and-counter-area">
                 <Link href="/contact" className="primary-btn4 black-bg">
                   <span className="icon">
@@ -78,7 +82,7 @@ const Home4Banner = () => {
                       <path d="M1 9L9 1M9 1C7.22222 1.33333 3.33333 2 1 1M9 1C8.66667 2.66667 8 6.33333 9 9" strokeWidth="1.5" strokeLinecap="round" />
                     </svg>
                   </span>
-                  <span className="content">Get A Proposal</span>
+                  <span className="content">View Our Works</span>
                   <span className="icon two">
                     <svg width={10} height={10} viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
                       <path d="M1 9L9 1M9 1C7.22222 1.33333 3.33333 2 1 1M9 1C8.66667 2.66667 8 6.33333 9 9" strokeWidth="1.5" strokeLinecap="round" />
@@ -95,18 +99,20 @@ const Home4Banner = () => {
                     </svg>
                   </div>
                   <div className="content">
-                    <div className="number">
+                    <div className="number">                       
+                      <span>MORE THAN</span>
                       <Counter
                         start={0}
-                        end={3}
+                        end={999}
                         speed={100}
                         forwardedRef={ref3}
                         as="h3"
                         className="counter"
                       />
-                      <span>X+</span>
+
+                      <span>+</span>
                     </div>
-                    <p>Success Rate</p>
+                    <p>TRUSTED CUSTOMERS</p>
                   </div>
                 </div>
               </div>
@@ -120,7 +126,7 @@ const Home4Banner = () => {
                   <div className="number">
                     <Counter
                       start={0}
-                      end={13}
+                      end={100}
                       speed={80}
                       forwardedRef={ref3}
                       as="h4"

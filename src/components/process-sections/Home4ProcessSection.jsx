@@ -15,12 +15,12 @@ const Home4ProcessSection = () => {
                                         </svg>
                                         <div className="single-process">
                                             <div className="step-no">
-                                                <span>Step</span>
-                                                <strong>01</strong>
+                                                <span>February 8, 2024</span>
+                                                {/* <strong>Branding</strong> */}
                                             </div>
                                             <div className="process-content">
-                                                <h5>Client <br />Onboarding</h5>
-                                                <p>Included <strong>meetings</strong> and <strong>questionnaires</strong> to gather key information.</p>
+                                                <h5>Everything You <br /> Should Know About Return</h5>
+                                                <p>Branding</p>
                                             </div>
                                         </div>
                                     </li>
@@ -30,24 +30,25 @@ const Home4ProcessSection = () => {
                                         </svg>
                                         <div className="single-process">
                                             <div className="step-no">
-                                                <span>Step</span>
-                                                <strong>02</strong>
+                                                <span>February 8, 2024</span>
+                                                {/* <strong>02</strong> */}
                                             </div>
                                             <div className="process-content">
-                                                <h5>Campaign <br />Setup</h5>
-                                                <p>Like <strong>Google Ads, Facebook Ads, email marketing,</strong> or other tools.</p>
+                                                <h5>6 Big Commerce Design <br /> Tips For Big Results</h5>
+                                                {/* <p>Like <strong>Google Ads, Facebook Ads, email marketing,</strong> or other tools.</p> */}
+                                                <p>Branding</p>
                                             </div>
                                         </div>
                                     </li>
                                     <li>
                                         <div className="single-process">
                                             <div className="step-no">
-                                                <span>Step</span>
-                                                <strong>03</strong>
+                                                <span>February 8, 2024</span>
+                                                {/* <strong>03</strong> */}
                                             </div>
                                             <div className="process-content">
-                                                <h5>Reporting &amp; <br />Insights</h5>
-                                                <p>A comprehensive report is delivered, outlining the results, <strong>ROI.</strong></p>
+                                                <h5>Four Steps To Conduct <br /> A Successful Usability</h5>
+                                                <p>Company</p>
                                             </div>
                                         </div>
                                     </li>

@@ -135,7 +135,7 @@ Version: 1.0
   --primary-color2: #78EB54;
   --primary-color2-opc: 120, 235, 84;
   --secondary-color: #003C30;
-  --primary-color3: #5956E9;
+  --primary-color3: #000;
   --primary-color3-opc: 89, 86, 233;
   --primary-color4: #60E59D;
   --primary-color4-opc: 96, 229, 157;
@@ -2298,7 +2298,7 @@ header.style-1 .main-menu {
 header.style-1 .main-menu > ul {
   list-style: none;
   margin: 0;
-  padding: 0 30px;
+  padding: 0 15px;
   border: 1px solid var(--borders-color);
   border-radius: 24px;
 }
@@ -19868,7 +19868,7 @@ header.style-7 .primary-btn3.four svg {
   32. Home3 Scroll Text CSS
 ========================================*/
 .home3-scroll-text-area {
-  background-image: url(../img/home3/home3-scroll-text-bg.png), linear-gradient(180deg, #5956E9 0%, #5956E9 100%);
+  background-image: url(../img/home3/home3-scroll-text-bg.png), linear-gradient(180deg, #000 0%, #000 100%);
   background-size: cover;
   background-repeat: no-repeat;
   padding: 72px 0;
@@ -25340,7 +25340,7 @@ header.style-7 .primary-btn3.four svg {
   line-height: 1;
   padding: 4px 13px;
   border-radius: 100px;
-  background: linear-gradient(90deg, #5956E9 0%, #00CA4D 100%);
+  background: linear-gradient(90deg, #000 0%, #00CA4D 100%);
   display: inline-block;
   margin-bottom: 15px;
 }
@@ -25822,7 +25822,7 @@ header.style-7 .primary-btn3.four svg {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(180deg, #5956E9 0%, #F0F0F0 100%);
+  background: linear-gradient(180deg, #000 0%, #F0F0F0 100%);
   border-radius: 50%;
   margin-left: auto;
   margin-right: auto;
@@ -28855,7 +28855,7 @@ header.style-7 .primary-btn3.four svg {
   left: unset;
   bottom: 0;
   right: 0;
-  background-color: #5956E9;
+  background-color: #000;
 }
 @media (max-width: 576px) {
   .service-page-banner-section .banner-img-wrap .counter-wrap .counter-area.two {
@@ -30388,7 +30388,7 @@ header.style-7 .primary-btn3.four svg {
 .job-form-modal .modal-dialog .modal-content .modal-header {
   padding: 35px 20px;
   border-bottom: 1px solid var(--borders-color);
-  background-image: url(../img/innerpages/job-form-modal-header-bg.png), linear-gradient(180deg, #5956E9 0%, #5956E9 100%);
+  background-image: url(../img/innerpages/job-form-modal-header-bg.png), linear-gradient(180deg, #000 0%, #000 100%);
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 20px 20px 0 0;
@@ -34829,7 +34829,7 @@ header.style-7 .primary-btn3.four svg {
   position: relative;
 }
 .about-page-counter-section .counter-wrapper {
-  background-image: url(../img/innerpages/about-page-counter-bg.png), linear-gradient(180deg, #5956E9 0%, #5956E9 100%);
+  background-image: url(../img/innerpages/about-page-counter-bg.png), linear-gradient(180deg, #000 0%, #000 100%);
   background-size: cover;
   background-repeat: no-repeat;
   padding: 55px 85px;

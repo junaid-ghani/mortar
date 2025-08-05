@@ -72,13 +72,14 @@ const Home4ServiceSection = () => {
                             <div className="row g-4 justify-content-between align-items-end">
                                 <div className="col-xl-5 col-lg-6">
                                     <div className="section-title2">
-                                        <h2><strong>To Provide</strong> Smart Solution.</h2>
+                                        
+                                        <h2><strong>Our Success </strong>Stories.</h2><p>Explore our portfolio and witness the innovative solutions we’ve delivered across industries. From sleek web designs to advanced AI-driven applications, our work showcases our commitment to quality, creativity, and excellence.</p>
                                     </div>
                                 </div>
                                 <div className="col-lg-3 d-flex justify-content-lg-end">
                                     <div className="result-area">
-                                        <span>100%</span>
-                                        <p>Measurable Results &amp; ROI.</p>
+                                        <span>100+</span>
+                                        <p>Award Wining.</p>
                                         <svg width={200} height={6} viewBox="0 0 200 6" xmlns="http://www.w3.org/2000/svg">
                                             <path d="M5 2.5L0 0.113249V5.88675L5 3.5V2.5ZM195 3.5L200 5.88675V0.113249L195 2.5V3.5ZM4.5 3.5H195.5V2.5H4.5V3.5Z" />
                                         </svg>
@@ -88,16 +89,16 @@ const Home4ServiceSection = () => {
                         </div>
                     </div>
                     <div className="row gy-md-5 gy-4">
-                        <div className="col-lg-4 col-md-6 wow animate fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
+                        <div className="col-lg-6 col-md-6 wow animate fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
                             <div className="service-card3 magnetic-item">
-                                <h4><Link href="/service/details">Digital <br /> Marketing.</Link></h4>
+                                <h4><Link href="/service/details">Chezzay <br /> Trending Ecommerce Website</Link></h4>
                                 <ul>
-                                    <li>+ Social Media Marketing</li>
-                                    <li>+ Email Marketing</li>
-                                    <li>+ Content Marketing</li>
+                                    <li>+ Trending Ecommerce Website</li>
+                                    <li>+ Development</li>
+                                    <li>+ Website</li>
                                 </ul>
                                 <Link href="/service/details" className="primary-btn3 three btn-hover">
-                                    View Details
+                                    View Our Work
                                     <svg width={10} height={10} viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
                                         <path d="M1 9L9 1M9 1C7.22222 1.33333 3.33333 2 1 1M9 1C8.66667 2.66667 8 6.33333 9 9" strokeWidth="1.5" strokeLinecap="round" />
                                     </svg>
@@ -108,16 +109,16 @@ const Home4ServiceSection = () => {
                                 </svg>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6 wow animate fadeInDown" data-wow-delay="400ms" data-wow-duration="1500ms">
+                        <div className="col-lg-6 col-md-6 wow animate fadeInDown" data-wow-delay="400ms" data-wow-duration="1500ms">
                             <div className="service-card3 two magnetic-item">
-                                <h4><Link href="/service/details">Branding and  <br /> Identity.</Link></h4>
+                                <h4><Link href="/service/details">Trading Website  <br /> Design & Development</Link></h4>
                                 <ul>
-                                    <li>+ Logo Design</li>
-                                    <li>+ Rebranding Services</li>
-                                    <li>+ Visual Branding</li>
+                                    <li>+ Development</li>
+                                    <li>+ App</li>
+                                    <li>+ Design</li>
                                 </ul>
                                 <Link href="/service/details" className="primary-btn3 three btn-hover">
-                                    View Details
+                                    View Our Work
                                     <svg width={10} height={10} viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
                                         <path d="M1 9L9 1M9 1C7.22222 1.33333 3.33333 2 1 1M9 1C8.66667 2.66667 8 6.33333 9 9" strokeWidth="1.5" strokeLinecap="round" />
                                     </svg>
@@ -128,7 +129,7 @@ const Home4ServiceSection = () => {
                                 </svg>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6 wow animate fadeInDown" data-wow-delay="600ms" data-wow-duration="1500ms">
+                        {/* <div className="col-lg-4 col-md-6 wow animate fadeInDown" data-wow-delay="600ms" data-wow-duration="1500ms">
                             <div className="service-card3 magnetic-item">
                                 <h4><Link href="/service/details">Content Creation <br /> &amp; Strategy.</Link></h4>
                                 <ul>
@@ -207,7 +208,7 @@ const Home4ServiceSection = () => {
                                     <path fillRule="evenodd" clipRule="evenodd" d="M68 0H60V250H68V0ZM48 173H40V250H48V173ZM20 73H28V250H20V73ZM8 134H0V250H8V134Z" />
                                 </svg>
                             </div>
-                        </div>
+                        </div> */}
                     </div>
                 </div>
             </div>
@@ -225,9 +226,9 @@ const Home4ServiceSection = () => {
                                             <svg width={88} height={64} viewBox="0 0 88 64" xmlns="http://www.w3.org/2000/svg">
                                                 <path fillRule="evenodd" clipRule="evenodd" d="M88 64V0L0 64H88ZM10 44L60 8H10V44Z" />
                                             </svg>
-                                            <h2><strong>Real Data-Driven</strong> Website Marketing.</h2>
+                                            <h2><strong>We’re Digitizal </strong> IT consulting agency.</h2>
                                         </div>
-                                        <p>Companies need innovative ideas to engage their target audience.</p>
+                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                                     </div>
                                 </div>
                                 <div className="col-xl-4 col-lg-2 d-lg-flex d-none justify-content-lg-end">
@@ -255,7 +256,7 @@ const Home4ServiceSection = () => {
                             </div>
                         </div>
                     </div>
-                    <div className="row g-xl-4 g-lg-3 g-4 mb-50">
+                    {/* <div className="row g-xl-4 g-lg-3 g-4 mb-50">
                         <div className="col-lg-3 col-sm-6 wow animate fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
                             <div className="single-counter bg-clip">
                                 <img src="/assets/img/home4/icon/home4-counter-vector1.svg" alt="" className="vector" />
@@ -263,7 +264,7 @@ const Home4ServiceSection = () => {
                                     <div className="number">
                                         <Counter
                                             start={0}
-                                            end={235}
+                                            end={30}
                                             speed={10}
                                             forwardedRef={ref6}
                                             as="h2"
@@ -332,11 +333,11 @@ const Home4ServiceSection = () => {
                                 </div>
                             </div>
                         </div>
-                    </div>
+                    </div> */}
                     <div className="row justify-content-center wow animate fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
                         <div className="col-xl-6 col-lg-8 col-md-10">
                             <div className="contact-btn-area two">
-                                <h6>To Make Sure to Best Service Provide Our Clients.</h6>
+                                <h6>"We loves sharing my shortcuts have been techniques with arolax consultancy teams emmense satisfaction."</h6>
                                 <a href="#" className="primary-btn4 transparent">
                                     <span className="icon">
                                         <svg width={10} height={10} viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
@@ -360,8 +361,8 @@ const Home4ServiceSection = () => {
                     <div className="row g-4 align-items-center mb-70 wow animate fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
                         <div className="col-lg-3 col-md-4">
                             <div className="result-area">
-                                <span>100%</span>
-                                <p>Measurable Results &amp; ROI.</p>
+                                <span>100+</span>
+                                <p>Award winning company.</p>
                                 <svg width={200} height={6} viewBox="0 0 200 6" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M5 2.5L0 0.113249V5.88675L5 3.5V2.5ZM195 3.5L200 5.88675V0.113249L195 2.5V3.5ZM4.5 3.5H195.5V2.5H4.5V3.5Z" />
                                 </svg>
@@ -369,8 +370,10 @@ const Home4ServiceSection = () => {
                         </div>
                         <div className="col-lg-6 col-md-8">
                             <div className="section-title2">
-                                <h2><strong>To Make Significant</strong> Impact.</h2>
-                                <p>Providing expert legal guidance tailored to your unique needs.</p>
+                                  
+                                <h2><strong>Take Your Business</strong> to the Next Level.</h2>
+                                {/* <p>Harness the power of AI and automation to revolutionize your business operations. Our AI-driven solutions help you optimize workflows, improve customer interactions, and increase efficiency.</p> */}
+                                {/* <p>From chatbots to predictive analytics, Digitizal ensures that your business stays ahead in the digital revolution.</p> */}
                             </div>
                         </div>
                     </div>
@@ -415,15 +418,21 @@ const Home4ServiceSection = () => {
                             <div className="industry-list" ref={industryListRef}>
                                 <ul>
                                     <li className="active">
-                                        <h2><Link href="/industry/details">Health Care</Link></h2>
+                                        <h2><Link href="/industry/details">About Us</Link></h2>
                                         <div className="industry-content">
-                                            <p>Establish a consistent and trustworthy brand identity for <strong>Hospitals, Clinics,</strong> &amp; <strong>Healthcare companies.</strong></p>
+                                            {/* <p>Establish a consistent and trustworthy brand identity for <strong>Hospitals, Clinics,</strong> &amp; <strong>Healthcare companies.</strong></p> */}
+                                            <p>
+                                            Harness the power of AI and automation to revolutionize your business operations. Our AI-driven solutions help you optimize workflows, improve customer interactions, and increase efficiency.
+                                            </p>
+                                            <p>
+                                            From chatbots to predictive analytics, Digitizal ensures that your business stays ahead in the digital revolution.
+                                            </p>
                                             <svg className="divider" width={313} height={6} viewBox="0 0 313 6" xmlns="http://www.w3.org/2000/svg">
                                                 <path d="M1 2.5C0.723858 2.5 0.5 2.72386 0.5 3C0.5 3.27614 0.723858 3.5 1 3.5V2.5ZM313 3L308 0.113249V5.88675L313 3ZM1 3.5H308.5V2.5H1V3.5Z" />
                                             </svg>
                                         </div>
                                     </li>
-                                    <li>
+                                    {/* <li>
                                         <h2><Link href="/industry/details">Pet Care &amp; Shop</Link></h2>
                                         <div className="industry-content">
                                             <p>Establish a consistent and trustworthy brand identity for <strong>Hospitals, Clinics,</strong> &amp; <strong>Healthcare companies.</strong></p>
@@ -431,8 +440,8 @@ const Home4ServiceSection = () => {
                                                 <path d="M1 2.5C0.723858 2.5 0.5 2.72386 0.5 3C0.5 3.27614 0.723858 3.5 1 3.5V2.5ZM313 3L308 0.113249V5.88675L313 3ZM1 3.5H308.5V2.5H1V3.5Z" />
                                             </svg>
                                         </div>
-                                    </li>
-                                    <li>
+                                    </li> */}
+                                    {/* <li>
                                         <h2><Link href="/industry/details">Entertainment</Link></h2>
                                         <div className="industry-content">
                                             <p>Establish a consistent and trustworthy brand identity for <strong>Hospitals, Clinics,</strong> &amp; <strong>Healthcare companies.</strong></p>
@@ -440,17 +449,17 @@ const Home4ServiceSection = () => {
                                                 <path d="M1 2.5C0.723858 2.5 0.5 2.72386 0.5 3C0.5 3.27614 0.723858 3.5 1 3.5V2.5ZM313 3L308 0.113249V5.88675L313 3ZM1 3.5H308.5V2.5H1V3.5Z" />
                                             </svg>
                                         </div>
-                                    </li>
-                                    <li>
-                                        <h2><Link href="/industry/details">Ecommerce</Link></h2>
+                                    </li> */}
+                                    {/* <li> */}
+                                        {/* <h2><Link href="/industry/details">Ecommerce</Link></h2>
                                         <div className="industry-content">
                                             <p>Establish a consistent and trustworthy brand identity for <strong>Hospitals, Clinics,</strong> &amp; <strong>Healthcare companies.</strong></p>
                                             <svg className="divider" width={313} height={6} viewBox="0 0 313 6" xmlns="http://www.w3.org/2000/svg">
                                                 <path d="M1 2.5C0.723858 2.5 0.5 2.72386 0.5 3C0.5 3.27614 0.723858 3.5 1 3.5V2.5ZM313 3L308 0.113249V5.88675L313 3ZM1 3.5H308.5V2.5H1V3.5Z" />
                                             </svg>
                                         </div>
-                                    </li>
-                                    <li>
+                                    </li> */}
+                                    {/* <li>
                                         <h2><Link href="/industry/details">Finance &amp; Banking</Link></h2>
                                         <div className="industry-content">
                                             <p>Establish a consistent and trustworthy brand identity for <strong>Hospitals, Clinics,</strong> &amp; <strong>Healthcare companies.</strong></p>
@@ -458,8 +467,8 @@ const Home4ServiceSection = () => {
                                                 <path d="M1 2.5C0.723858 2.5 0.5 2.72386 0.5 3C0.5 3.27614 0.723858 3.5 1 3.5V2.5ZM313 3L308 0.113249V5.88675L313 3ZM1 3.5H308.5V2.5H1V3.5Z" />
                                             </svg>
                                         </div>
-                                    </li>
-                                    <li>
+                                    </li> */}
+                                    {/* <li>
                                         <h2><Link href="/industry/details">Hospitality &amp; Travel</Link></h2>
                                         <div className="industry-content">
                                             <p>Establish a consistent and trustworthy brand identity for <strong>Hospitals, Clinics,</strong> &amp; <strong>Healthcare companies.</strong></p>
@@ -467,7 +476,7 @@ const Home4ServiceSection = () => {
                                                 <path d="M1 2.5C0.723858 2.5 0.5 2.72386 0.5 3C0.5 3.27614 0.723858 3.5 1 3.5V2.5ZM313 3L308 0.113249V5.88675L313 3ZM1 3.5H308.5V2.5H1V3.5Z" />
                                             </svg>
                                         </div>
-                                    </li>
+                                    </li> */}
                                 </ul>
                                 <Link href="/industry" className="details-btn">
                                     View All Industries
@@ -487,10 +496,10 @@ const Home4ServiceSection = () => {
                                         <div className="counter-wrap">
                                             <div className="counter-content">
                                                 <div className="number">
-                                                    <h4>98</h4>
-                                                    <span>%</span>
+                                                    <h4>2.5</h4>
+                                                    <span>M</span>
                                                 </div>
-                                                <span>Success Rate</span>
+                                                <span>Global Consulting</span>
                                             </div>
                                             <svg className="arrow" width={15} height={15} viewBox="0 0 15 15" xmlns="http://www.w3.org/2000/svg">
                                                 <path d="M1 14L13 2M13 2C10.3333 2.5 4.5 3.5 1 2M13 2C12.5 4.5 11.5 10 13 14" strokeWidth={2} strokeLinecap="round" />

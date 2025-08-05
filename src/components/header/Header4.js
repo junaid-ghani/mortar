@@ -150,8 +150,8 @@ const Header4 = () => {
                 <div className="sidebar-logo-area d-flex justify-content-between align-items-center">
                     <div className="sidebar-logo-wrap">
                         <Link href="/">
-                            <img alt="image" src="/assets/img/right-sidebar-sm-logo.svg" className="light" />
-                            <img alt="image" src="/assets/img/right-sidebar-sm-logo-white.svg" className="dark" />
+                            <img alt="image" src="/assets/img/logo.png" className="light" />
+                            <img alt="image" src="/assets/img/logo.png" className="dark" />
                         </Link>
                     </div>
                     <div className="right-sidebar-close-btn" onClick={toggleRightSidebar}>
@@ -222,15 +222,15 @@ const Header4 = () => {
             <header className={`header-area style-4 ${pathname === "/portfolio/carousel" || pathname === "/digital-agency" || pathname === "/digital-agency-dark" ? "position-absolute" : ""} ${state.scrollY > 20 ? "sticky" : ""}`}>
                 <div className="container-fluid d-flex flex-nowrap align-items-center justify-content-between">
                     <div className="company-logo">
-                        <Link href="/" className="logo-dark"><img alt="image" className="img-fluid" src="/assets/img/header-logo.svg" /></Link>
-                        <Link href="/" className="logo-light"><img alt="image" className="img-fluid" src="/assets/img/header-logo-white.svg" /></Link>
+                        <Link href="/" className="logo-dark"><img alt="image" className="img-fluid" src="/assets/img/logo.png" /></Link>
+                        <Link href="/" className="logo-light"><img alt="image" className="img-fluid" src="/assets/img/logo.png" /></Link>
                     </div>
                     <div className="menu-wrap">
                         <div className={`main-menu ${state.isSidebarOpen ? "show-menu" : ""}`}>
                             <div className="mobile-logo-area d-lg-none d-flex align-items-center justify-content-between">
                                 <Link href="/" className="mobile-logo-wrap">
-                                    <img alt="image" className="img-fluid light" src="/assets/img/header-logo.svg" />
-                                    <img alt="image" className="img-fluid dark" src="/assets/img/header-logo-white.svg" />
+                                    <img alt="image" className="img-fluid light" src="/assets/img/logo.png" />
+                                    <img alt="image" className="img-fluid dark" src="/assets/img/logo.png" />
                                 </Link>
                                 <div className="menu-close-btn" onClick={toggleSidebar}>
                                     <i className="bi bi-x" />

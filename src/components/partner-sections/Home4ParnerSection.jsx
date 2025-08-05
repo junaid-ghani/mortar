@@ -5,7 +5,8 @@ const Home4ParnerSection = () => {
     <div className="partner-area four mb-130">
       <div className="container">
         <div className="partner-title-area wow animate fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
-          <h6>Our Globally <span>20K+</span> Clients.</h6>
+          {/* Worked with world famous brands and partners */}
+          <h6>Worked with world <span>famous brands</span> and partners.</h6>
           <h6>Our Happy Cleints <span>90%+</span></h6>
         </div>
         <div className="partner-wrap">

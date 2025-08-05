@@ -10,9 +10,10 @@ const Home4FeatureSection = () => {
                         <div className="col-xl-10 col-lg-11">
                             <div className="row g-4 justify-content-between align-items-end">
                                 <div className="col-xl-5 col-lg-6 wow animate fadeInLeft" data-wow-delay="200ms" data-wow-duration="1500ms">
-                                    <div className="section-title2">
-                                        <h2><strong>Marketing</strong> Solutions Easily.</h2>
-                                        <p>Providing expert legal guidance tailored to your unique needs.</p>
+                                    <div className="section-title2">                                        
+
+                                        <h2><strong>Our Core </strong>Expertise.</h2>
+                                        <p>We offer a comprehensive range of professional services tailored to meet your business needs. From development to design, our team ensures high-quality solutions that drive success.</p>
                                     </div>
                                 </div>
                                 <div className="col-lg-5 wow animate fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
@@ -57,8 +58,9 @@ const Home4FeatureSection = () => {
                                     </g>
                                 </svg>
                                 <div className="feature-content">
-                                    <h4>Marketing <br /> Automation</h4>
-                                    <p>Marketing automation refers to the use of software &amp; technology to streamline, automate.</p>
+                                     
+                                    <h4>Website <br /> Development</h4>
+                                    <p>From blazing-fast eCommerce stores to lead-generating corporate sites – we build digital homes for brands.</p>
                                 </div>
                             </div>
                         </div>
@@ -88,8 +90,8 @@ const Home4FeatureSection = () => {
                                     </g>
                                 </svg>
                                 <div className="feature-content">
-                                    <h4>Measurable <br /> Results &amp; ROI</h4>
-                                    <p>Tracking performance metrics, analytics, and delivering a strong return on investment (ROI).</p>
+                                    <h4>Software <br /> Development</h4>
+                                    <p>Data-driven social strategies that grow followers, engagement, and sales—proven by 200+ brands.</p>
                                 </div>
                             </div>
                         </div>
@@ -119,8 +121,8 @@ const Home4FeatureSection = () => {
                                     </g>
                                 </svg>
                                 <div className="feature-content">
-                                    <h4>Cost-Effective <br /> Solutions</h4>
-                                    <p>They are paying for will deliver results without exceeding their budget and plans efficiently.</p>
+                                    <h4>Mobile <br/> Application</h4>
+                                    <p>From sleek UI/UX to robust backend – we craft iOS and Android apps that drive 5x engagement.</p>
                                 </div>
                             </div>
                         </div>
@@ -150,8 +152,8 @@ const Home4FeatureSection = () => {
                                     </g>
                                 </svg>
                                 <div className="feature-content">
-                                    <h4>Analytics and <br /> Reporting</h4>
-                                    <p>Essential components for any marketing agency campaigns and provide valuable insights.</p>
+                                    <h4>Social Media <br />Marketing</h4>
+                                    <p>Data-driven social strategies that grow followers, engagement, and sales—proven by 200+ brands.</p>
                                 </div>
                             </div>
                         </div>
@@ -166,7 +168,7 @@ const Home4FeatureSection = () => {
                                             <path d="M1 9L9 1M9 1C7.22222 1.33333 3.33333 2 1 1M9 1C8.66667 2.66667 8 6.33333 9 9" strokeWidth="1.5" strokeLinecap="round" />
                                         </svg>
                                     </span>
-                                    <span className="content">Let’s Talk</span>
+                                    <span className="content">View Our Work</span>
                                     <span className="icon two">
                                         <svg width={10} height={10} viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
                                             <path d="M1 9L9 1M9 1C7.22222 1.33333 3.33333 2 1 1M9 1C8.66667 2.66667 8 6.33333 9 9" strokeWidth="1.5" strokeLinecap="round" />
